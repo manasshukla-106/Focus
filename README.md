@@ -218,29 +218,6 @@ MIT © 2026 — Free to use, modify, and learn from.
 
 ---
 
-## 🎨 Design Philosophy
-
-**FOCUS** prioritizes:
-- **Minimalism** — Clean interface with no distractions
-- **Usability** — Intuitive buttons and instant visual feedback
-- **Accessibility** — Sufficient contrast, readable fonts, clear labels
-- **Performance** — Optimized renders, efficient animations
-- **Subtlety** — Audio chime is notification, not jarring alarm
-
----
-
-## 📝 Future Enhancements
-
-Ideas for future versions:
-- Dark/light mode toggle
-- Custom session naming (e.g., "Chapter 1: Organic Chemistry")
-- Session history log
-- Export session data to CSV
-- Keyboard shortcuts (Space to start/pause)
-- Background customization
-
----
-
 <div align="center">
 
 **Built with ❤️ using React + Vite**
