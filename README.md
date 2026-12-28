@@ -172,7 +172,7 @@ Browser (JS + JSX)
 
 ---
 
-## 📖 Example Sessions / Screenshots 
+## 🖼️ Screenshots 
 
 <img width="897" height="857" alt="Screenshot 2026-12-26 131405" src="https://github.com/user-attachments/assets/674e228c-a775-49ad-9f74-694d6b8ce812" />
 <img width="915" height="862" alt="Screenshot 2026-12-26 131451" src="https://github.com/user-attachments/assets/d946a3c9-f7de-4d54-aa66-4cf50373a444" />
